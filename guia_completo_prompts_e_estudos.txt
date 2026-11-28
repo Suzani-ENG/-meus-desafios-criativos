@@ -1,0 +1,47 @@
+====================================================================
+GUIA DE CRIAÇÃO DE PROMPTS E LISTA DE TAREFAS PARA ESTUDOS
+====================================================================
+
+1. ESTRUTURA BASE DO COMANDO (MOLDE MESTRE)
+--------------------------------------------------------------------
+"Quero que a IA gere [tipo de conteúdo] para [público], com o objetivo de [resultado]. Considere o seguinte contexto: [contexto]. O conteúdo deve ter [formato]. Evite [o que evitar]."
+
+--------------------------------------------------------------------
+
+2. COMANDO FINAL APLICADO AO PROJETO
+--------------------------------------------------------------------
+"Quero que a IA gere uma lista de tarefas para estudantes, com o objetivo de melhorar a organização dos estudos. Considere o seguinte contexto: rotina de estudos diária. O conteúdo deve ter formato de lista simples. Evite linguagem técnica."
+
+--------------------------------------------------------------------
+
+3. RESULTADO FINAL: LISTA DE TAREFAS PARA ROTINA DIÁRIA DE ESTUDOS
+--------------------------------------------------------------------
+* Escolha a prioridade do dia: Decida qual é a matéria ou tarefa mais importante para resolver hoje antes de abrir qualquer livro.
+* Prepare o espaço: Limpe a mesa e deixe por perto apenas o material que você vai usar naquele momento.
+* Afaste o celular: Coloque o aparelho no modo silencioso ou deixe-o em outro cômodo para evitar distrações.
+* Comece pelo mais difícil: Resolva primeiro o assunto que exige mais atenção, enquanto você ainda está com energia.
+* Faça pequenas pausas: A cada 45 ou 50 minutos de estudo, pare por 10 minutos para beber água, esticar o corpo e descansar a vista.
+* Pratique o conteúdo: Depois de ler ou assistir à aula, faça exercícios ou tente explicar a matéria em voz alta com as suas próprias palavras.
+* Anote onde parou: Antes de encerrar o dia, marque a página ou o tópico em que terminou para saber exatamente por onde começar amanhã.
+
+--------------------------------------------------------------------
+
+4. VERSÃO EXPANDIDA (PLANEJAMENTO SEMANAL, DIÁRIO E REVISÃO)
+--------------------------------------------------------------------
+[Planejamento Semanal - Todo domingo ou segunda-feira]
+- Mapear prazos: Anotar todas as datas de provas, entregas de trabalhos e seminários da semana no calendário.
+- Definir prioridades: Listar as 3 matérias ou tarefas mais difíceis/urgentes da semana para resolver primeiro.
+- Bloquear horários na agenda: Separar blocos fixos de estudo (ex: 1h30 por dia) respeitando horários de aula, trabalho e descanso.
+- Separar o material: Deixar livros, PDFs, links e anotações já organizados em pastas por disciplina antes de começar a semana.
+
+[Rotina Diária - Antes e durante os estudos]
+- Escolher a tarefa principal do dia: Definir qual é o único tópico que precisa ser vencido hoje para o dia valer a pena.
+- Preparar o ambiente: Limpar a mesa, pegar uma garrafa de água e deixar apenas o material da matéria atual à vista.
+- Eliminar distrações: Colocar o celular no modo "Não Perturbe" ou deixá-lo em outro cômodo durante os blocos de foco.
+- Aplicar ciclos de foco: Estudar usando blocos cronometrados (ex: 50 minutos de foco total + 10 minutos de pausa longe das telas).
+- Praticar estudo ativo: Fazer exercícios, mapas mentais ou explicar a matéria em voz alta em vez de apenas reler ou grifar textos.
+
+[Revisão e Encerramento - No fim do dia ou da semana]
+- Registrar o que foi feito: Marcar as tarefas concluídas e anotar exatamente onde parou para facilitar o recomeço no dia seguinte.
+- Aplicar revisão espaçada: Revisar rapidamente o conteúdo estudado há 24 horas, 7 dias e 30 dias para fixar na memória.
+- Ajustar o cronograma: Reorganizar o que ficou atrasado sem culpa, distribuindo o conteúdo nos espaços livres da próxima semana.
